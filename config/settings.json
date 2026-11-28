@@ -1,0 +1,32 @@
+{
+    "projects": {
+        "77982A21-5968-331F-7AC4-432273125357": {
+            "config-debug": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "config-release": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "dependencies": [],
+            "dependents": [],
+            "name": "Pipeline_proj",
+            "property-lib": false,
+            "property-pch": true,
+            "property-vcpkg": false,
+            "property-window": true
+        }
+    },
+    "projects_name_to_guid": {
+        "Pipeline_proj": "77982A21-5968-331F-7AC4-432273125357"
+    },
+    "solution_guid": "23DF4FB0-4D11-009E-185B-59A85D2719A8",
+    "solution_name": "Pipeline_3D",
+    "startup_project": "",
+    "version": "2.0"
+}
